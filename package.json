@@ -1,0 +1,20 @@
+{
+  "name": "house-walkthrough",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./ --outDir docs",
+    "preview": "vite preview --outDir docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "three": "^0.180.0",
+    "vite": "^6.4.6"
+  },
+  "private": true
+}
